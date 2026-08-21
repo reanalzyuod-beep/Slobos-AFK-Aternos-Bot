@@ -1,18 +1,24 @@
 {
-  "name": "minecraft-afk-bot",
-  "version": "2.2",
-  "description": "Robust AFK bot for Minecraft servers with infinite uptime.",
-  "main": "index.js",
+  "name": "sayed-minecraft-bot",
+  "version": "9.0.0",
+  "description": "Advanced 3-bot team for Aternos 24/7 — v9.0 with full anti-detection bypass",
+  "main": "bot.js",
   "scripts": {
-    "start": "node index.js",
-    "test": "node --check index.js"
+    "start":      "node -r dotenv/config bot.js",
+    "start:team": "node -r dotenv/config bot-team.js",
+    "dev":        "node --watch -r dotenv/config bot.js",
+    "dev:team":   "node --watch -r dotenv/config bot-team.js"
   },
-  "author": "Lamgerr",
-  "license": "MIT",
   "dependencies": {
-    "express": "^4.18.1",
-    "minecraft-data": "^3.103.0",
-    "mineflayer": "^4.34.0",
-    "mineflayer-pathfinder": "^2.1.1"
+    "dotenv":               "^16.4.7",
+    "mineflayer":           "^4.37.1",
+    "mineflayer-pathfinder": "^2.4.5",
+    "minecraft-data":        "^3.74.0"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
